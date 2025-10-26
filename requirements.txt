@@ -1,0 +1,9 @@
+onnx==1.14.0
+onnx-tf==1.10.0
+tensorflow==2.15.0
+keras==2.15.0
+tensorflow-addons==0.22.0
+tensorflowjs==4.22.0
+numpy==1.26.4
+tensorflow-hub==0.16.1
+tensorflow-probability==0.22.1
